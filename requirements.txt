@@ -1,21 +1,15 @@
-# Dashboard
-streamlit==1.66.0
-plotly==7.1.0
 
-# Data / ML
-pandas==3.0.6
-numpy==2.5.4
-scipy==1.18.1
-scikit-learn==1.5.1
-statsmodels==0.15.0
-joblib==1.6.0
-pyarrow==26.0.0
-
-# Notebooks / EDA plots
-matplotlib==3.11.2
-seaborn==0.13.2
-
-# AWS + auth
+streamlit
+plotly
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+joblib
+pyarrow
+matplotlib
+seaborn
 boto3
 cryptography
-requests==2.34.2
+requests
