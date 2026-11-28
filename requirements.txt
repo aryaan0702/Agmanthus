@@ -4,7 +4,7 @@ plotly
 pandas
 numpy
 scipy
-scikit-learn
+scikit-learn==1.5.1
 statsmodels
 joblib
 pyarrow
