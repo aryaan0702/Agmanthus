@@ -1,8 +1,5 @@
 import streamlit as st
 import plotly.express as px
-import sklearn
-
-print("SCIKIT-LEARN VERSION:", sklearn.__version__)
 
 from cloud_auth.telemetry import load_scored, run_telemetry_pipeline
 
